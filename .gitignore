@@ -1,0 +1,9 @@
+conversations
+prompts
+themes
+.tmp*
+deno.json
+MEMORY.md
+settings_backup.json
+keymap.json.*
+ssh_connections.json
