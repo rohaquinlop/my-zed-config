@@ -19,13 +19,7 @@
             "space e": "project_panel::ToggleFocus",
             "g n": "pane::ActivateNextItem",
             "g p": "pane::ActivatePreviousItem",
-            "] b": "pane::ActivateNextItem",
-            "[ b": "pane::ActivatePreviousItem",
             "g b": "pane::ActivateLastItem",
-
-            // Helix reference navigation aliases.
-            "] l": "editor::GoToNextReference",
-            "[ h": "editor::GoToPreviousReference",
         },
     },
     {
@@ -38,7 +32,6 @@
             "k": "menu::SelectPrevious",
             "l": "project_panel::ExpandSelectedEntry",
             "enter": "project_panel::Open",
-            "space": "project_panel::Open",
             "o": "project_panel::OpenPermanent",
             "v": "project_panel::OpenSplitVertical",
             "x": "project_panel::OpenSplitHorizontal",
